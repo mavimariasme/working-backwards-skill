@@ -1,10 +1,10 @@
 # tech-env.md Document Structure
 
-Use this as the skeleton when producing the final document. Include only the sections that apply (greenfield vs brownfield). Remove placeholder comments before delivering.
+Use this as the skeleton when producing the final document. Pick the format set by the engagement type: **Minimal** for a 1-day or 2-day AI-DLC workshop, **Comprehensive** for a production project. Include only the sections that apply (greenfield vs brownfield). Write the content in the team's chosen working language, but keep the filename `tech-env.md` and the canonical section headings. Remove placeholder comments before delivering.
 
 ## Minimal Format
 
-For teams that need to start quickly. AI-DLC will ask clarifying questions for anything missing.
+For workshops and teams that need to start quickly. AI-DLC will ask clarifying questions for anything missing.
 
 ````markdown
 # Technical Environment: [Project Name]
